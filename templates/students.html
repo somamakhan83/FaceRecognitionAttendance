@@ -1,0 +1,85 @@
+{% extends "base.html" %} {% block title %}Manage Students{% endblock %} {% block content %}
+
+<h1>Student Registration</h1>
+<p>Register and manage students.</p>
+
+{% if error %}
+<p class="error">{{ error }}</p>
+{% endif %}
+
+<div class="student-layout">
+
+    <div class="card">
+        <h2>Add New Student</h2>
+
+        <form method="POST" id="studentForm">
+
+            <label>Student Name</label>
+            <input type="text" name="name" required>
+
+            <label>Roll Number</label>
+            <input type="text" name="roll_no" required>
+
+            <label>Course</label>
+            <input type="text" name="course" required>
+
+            <h3>Capture Student Face</h3>
+
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas" hidden></canvas>
+
+            <input type="hidden" name="photo" id="photo">
+
+            <button type="button" id="capture">
+                Capture Face
+            </button>
+
+            <p id="captureStatus">Camera not captured</p>
+
+            <button type="submit">Register Student</button>
+
+        </form>
+    </div>
+
+</div>
+
+<div class="card">
+    <h2>Registered Students</h2>
+
+    {% for student in students %}
+
+    <div class="card">
+
+        <h3>{{ student.name }}</h3>
+
+        <p><b>Student ID:</b> {{ student.id }}</p>
+        <p><b>Name:</b> {{ student.name }}</p>
+        <p><b>Roll Number:</b> {{ student.roll_no }}</p>
+        <p><b>Course:</b> {{ student.course }}</p>
+        <p><b>Registration Date:</b> {{ student.created_at }}</p>
+
+        <a href="{{ url_for('edit_student', student_id=student.id) }}">
+            <button type="button">Edit Student</button>
+        </a>
+
+        <form method="POST" action="{{ url_for('delete_student', student_id=student.id) }}" onsubmit="return confirm('Are you sure you want to delete this student?');">
+
+            <button type="submit" style="background:#dc2626;color:white;">
+                Delete Student
+            </button>
+
+        </form>
+
+    </div>
+
+    {% else %}
+
+    <p>No students registered yet.</p>
+
+    {% endfor %}
+
+</div>
+
+<script src="{{ url_for('static', filename='camera.js') }}"></script>
+
+{% endblock %}

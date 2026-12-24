@@ -1,0 +1,128 @@
+{% extends "base.html" %} {% block title %}Dashboard{% endblock %} {% block content %}
+
+<h1>Attendance Dashboard</h1>
+<p>Face Recognition Attendance System Overview</p>
+
+<div class="dashboard-cards">
+
+    <div class="card">
+        <h3>Total Students</h3>
+        <h2>{{ students }}</h2>
+    </div>
+
+    <div class="card">
+        <h3>Present Today</h3>
+        <h2>{{ present }}</h2>
+    </div>
+
+    <div class="card">
+        <h3>Total Attendance</h3>
+        <h2>{{ total_attendance }}</h2>
+    </div>
+
+    <div class="card">
+        <h3>Attendance Percentage</h3>
+        <h2>{{ percentage }}%</h2>
+    </div>
+
+</div>
+
+<div class="card">
+    <h2>Weekly Attendance Statistics</h2>
+    <div style="height:300px; position:relative;">
+        <canvas id="attendanceChart"></canvas>
+    </div>
+</div>
+
+<div class="card">
+    <h2>Monthly Attendance Statistics</h2>
+    <div style="height:300px; position:relative;">
+        <canvas id="monthlyChart"></canvas>
+    </div>
+</div>
+
+<div class="card">
+    <h2>Quick Actions</h2>
+    <p><a href="{{ url_for('students') }}">Manage Students</a></p>
+    <p><a href="{{ url_for('attendance') }}">View Attendance</a></p>
+    <p><a href="{{ url_for('reports') }}">View Reports</a></p>
+    <p><a href="{{ url_for('export_attendance') }}">Download Excel Report</a></p>
+</div>
+
+<div id="chartData" data-weekly-labels='{{ weekly_labels | tojson }}' data-weekly-values='{{ weekly_data | tojson }}' data-monthly-labels='{{ monthly_labels | tojson }}' data-monthly-values='{{ monthly_data | tojson }}' hidden>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+
+        const source = document.getElementById("chartData");
+
+        const weeklyLabels = JSON.parse(source.dataset.weeklyLabels);
+        const weeklyValues = JSON.parse(source.dataset.weeklyValues);
+
+        const monthlyLabels = JSON.parse(source.dataset.monthlyLabels);
+        const monthlyValues = JSON.parse(source.dataset.monthlyValues);
+
+        if (typeof Chart === "undefined") {
+            console.error("Chart.js failed to load.");
+            return;
+        }
+
+        new Chart(document.getElementById("attendanceChart"), {
+            type: "bar",
+            data: {
+                labels: weeklyLabels,
+                datasets: [{
+                    label: "Students Present",
+                    data: weeklyValues,
+                    backgroundColor: "#2196f3",
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            precision: 0
+                        }
+                    }
+                }
+            }
+        });
+
+        new Chart(document.getElementById("monthlyChart"), {
+            type: "line",
+            data: {
+                labels: monthlyLabels,
+                datasets: [{
+                    label: "Monthly Attendance",
+                    data: monthlyValues,
+                    borderColor: "#00c853",
+                    backgroundColor: "rgba(0,200,83,0.2)",
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            precision: 0
+                        }
+                    }
+                }
+            }
+        });
+
+    });
+</script>
+
+{% endblock %}

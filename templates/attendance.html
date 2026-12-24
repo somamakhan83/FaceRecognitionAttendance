@@ -1,0 +1,94 @@
+{% extends "base.html" %} {% block title %}Attendance{% endblock %} {% block content %}
+
+<h1>Face Recognition Attendance</h1>
+<p>Scan student face to mark attendance automatically.</p>
+
+<div class="card">
+
+    <h2>Live Camera</h2>
+
+    <video id="video" autoplay playsinline></video>
+
+    <canvas id="canvas" hidden></canvas>
+
+
+
+    <p id="result">Camera starting...</p>
+
+</div>
+
+<div class="card">
+
+    <h2>Attendance Records</h2>
+
+    <form method="GET" action="{{ url_for('attendance') }}">
+
+        <label>Search Name or Roll Number</label>
+
+        <input type="text" name="q" placeholder="Enter student name or roll number" value="{{ search_query }}">
+
+        <br><br>
+
+        <label>Filter by Date</label>
+
+        <input type="date" name="date" value="{{ selected_date }}">
+
+        <br><br>
+
+        <button type="submit">Search / Filter</button>
+
+        <a href="{{ url_for('attendance') }}">
+            <button type="button">Reset</button>
+        </a>
+
+    </form>
+
+    <br>
+
+    <h3>Filtered Attendance: {{ records|length }}</h3>
+
+    <div style="overflow-x:auto;">
+
+        <table border="1" cellpadding="10" cellspacing="0" style="width:100%; border-collapse:collapse;">
+
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Roll Number</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Match Score</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for record in records %}
+
+                <tr>
+                    <td>{{ record.name }}</td>
+                    <td>{{ record.roll_no }}</td>
+                    <td>{{ record.attendance_date }}</td>
+                    <td>{{ record.attendance_time }}</td>
+                    <td>{{ record.match_score }}</td>
+                </tr>
+
+                {% else %}
+
+                <tr>
+                    <td colspan="5">No attendance records found.</td>
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='attendance.js') }}"></script>
+
+{% endblock %}

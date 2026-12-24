@@ -1,0 +1,33 @@
+{% extends "base.html" %} {% block title %}Attendance Reports{% endblock %} {% block content %}
+
+<h1>Attendance Reports</h1>
+
+<div class="card">
+
+    <form method="GET">
+
+        <label>Select Date</label>
+
+        <input type="date" name="date" value="{{ selected_date }}" required>
+
+        <button type="submit">Show Report</button>
+
+    </form>
+
+    <h2>Records for {{ selected_date }}</h2>
+
+    {% for record in records %}
+
+    <p>
+        {{ record.name }} | {{ record.roll_no }} | {{ record.attendance_time }}
+    </p>
+
+    {% else %}
+
+    <p>No attendance records found.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}
