@@ -1,0 +1,189 @@
+﻿Diagnose log at 2026-12-24T18:21:09Z
+
+AppPath: C:\Program Files\Git\ucrt64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\ucrt64\bin\
+Version: 3.1.0+5c25c980e233961639704b4201a1e0e0e8a32326
+
+------------
+Diagnostic: Environment
+Outcome: Success
+Log:
+OSType: Windows
+OSVersion: 10.0.26300.0
+Reading environment variables
+Variables:
+ProgramW6432=C:\Program Files
+PLINK_PROTOCOL=ssh
+MSYSTEM_PREFIX=C:/Program Files/Git/ucrt64
+INFOPATH=C:\Program Files\Git\ucrt64\local\info;C:\Program Files\Git\ucrt64\share\info;C:\Program Files\Git\usr\local\info;C:\Program Files\Git\usr\share\info;C:\Program Files\Git\usr\info;C:\Program Files\Git\share\info
+TERM_PROGRAM_VERSION=3.8.3
+LOCALAPPDATA=C:\Users\shamama khan\AppData\Local
+USERDOMAIN_ROAMINGPROFILE=DESKTOP-CPUDGA0
+USERPROFILE=C:\Users\shamama khan
+PROCESSOR_IDENTIFIER=AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+ProgramFiles(x86)=C:\Program Files (x86)
+MANPATH=C:\Program Files\Git\ucrt64\local\man;C:\Program Files\Git\ucrt64\share\man;C:\Program Files\Git\usr\local\man;C:\Program Files\Git\usr\share\man;C:\Program Files\Git\usr\man;C:\Program Files\Git\share\man
+SSH_ASKPASS=C:/Program Files/Git/ucrt64/bin/git-askpass.exe
+LOGONSERVER=\\DESKTOP-CPUDGA0
+PKG_CONFIG_SYSTEM_INCLUDE_PATH=C:/Program Files/Git/ucrt64/include
+MINGW_PREFIX=C:/Program Files/Git/ucrt64
+ProgramData=C:\ProgramData
+SESSIONNAME=Console
+USERNAME=shamama khan
+GIT_EXEC_PATH=C:/Program Files/Git/ucrt64/libexec/git-core
+DISPLAY=needs-to-be-defined
+PKG_CONFIG_PATH=C:\Program Files\Git\ucrt64\lib\pkgconfig;C:\Program Files\Git\ucrt64\share\pkgconfig
+SYSTEMROOT=C:\WINDOWS
+COMPUTERNAME=DESKTOP-CPUDGA0
+APPDATA=C:\Users\shamama khan\AppData\Roaming
+TEMP=C:\Users\SHAMAM~1\AppData\Local\Temp
+PROGRAMFILES=C:\Program Files
+PROCESSOR_LEVEL=23
+TMP=C:\Users\SHAMAM~1\AppData\Local\Temp
+MINGW_CHOST=x86_64-w64-mingw32
+MSYSTEM_CHOST=x86_64-w64-mingw32
+PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+MSYSTEM_CARCH=x86_64
+PWD=C:/xampp/htdocs/FaceRecognitionAttendance
+ORIGINAL_TMP=C:/Users/SHAMAM~1/AppData/Local/Temp
+COMMONPROGRAMFILES=C:\Program Files\Common Files
+NUMBER_OF_PROCESSORS=8
+COMSPEC=C:\WINDOWS\system32\cmd.exe
+HOSTNAME=DESKTOP-CPUDGA0
+MINGW_PACKAGE_PREFIX=mingw-w64-ucrt-x86_64
+CommonProgramW6432=C:\Program Files\Common Files
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+MSYSTEM=UCRT64
+SHELL=C:\Program Files\Git\usr\bin\bash.exe
+PKG_CONFIG_SYSTEM_LIBRARY_PATH=C:/Program Files/Git/ucrt64/lib
+HOMEDRIVE=C:
+PUBLIC=C:\Users\Public
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW
+OS=Windows_NT
+GIT_TRACE2_PARENT_NAME=diagnose
+TERM=xterm-256color
+EFC_10736_1592913036=1
+ORIGINAL_PATH=C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\shamama khan\bin;C:\Program Files\Python314\Scripts;C:\Program Files\Python314;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Java\jre1.8.0_471\bin;C:\Program Files\MongoDB\Server\8.3\bin;C:\Program Files\nodejs;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Users\shamama khan\AppData\Local\Microsoft\WindowsApps;C:\Users\shamama khan\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\CLion 2025.2.1\bin;C:\Users\shamama khan\.dotnet\tools;C:\Program Files\mongosh;C:\Users\shamama khan\AppData\Roaming\npm;C:\Users\shamama khan\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim
+EXEPATH=C:\Program Files\Git
+PATH=C:/Program Files/Git/ucrt64/libexec/git-core;C:\Users\shamama khan\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\shamama khan\bin;C:\Program Files\Python314\Scripts;C:\Program Files\Python314;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\Java\jre1.8.0_471\bin;C:\Program Files\MongoDB\Server\8.3\bin;C:\Program Files\nodejs;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Users\shamama khan\AppData\Local\Microsoft\WindowsApps;C:\Users\shamama khan\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\CLion 2025.2.1\bin;C:\Users\shamama khan\.dotnet\tools;C:\Program Files\mongosh;C:\Users\shamama khan\AppData\Roaming\npm;C:\Users\shamama khan\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl
+CONFIG_SITE=C:/Program Files/Git/etc/config.site
+ORIGINAL_TEMP=C:/Users/SHAMAM~1/AppData/Local/Temp
+SYSTEMDRIVE=C:
+PROCESSOR_REVISION=a000
+WINDIR=C:\WINDOWS
+DriverData=C:\Windows\System32\Drivers\DriverData
+OneDrive=C:\Users\shamama khan\OneDrive
+USERDOMAIN=DESKTOP-CPUDGA0
+ACLOCAL_PATH=C:\Program Files\Git\ucrt64\share\aclocal;C:\Program Files\Git\usr\share\aclocal
+_=C:/Program Files/Git/ucrt64/bin/git
+HOMEPATH=\Users\shamama khan
+PS1=\[\033]0;$TITLEPREFIX:$PWD\007\]\n\[\033[32m\]\u@\h \[\033[35m\]$MSYSTEM \[\033[33m\]\w\[\033[36m\]`__git_ps1`\[\033[0m\]\n$ 
+ALLUSERSPROFILE=C:\ProgramData
+GIT_TRACE2_PARENT_SID=3561c9e3-8dd2-43b3-8709-820306ceb7aa
+OneDriveConsumer=C:\Users\shamama khan\OneDrive
+__COMPAT_LAYER=DetectorsAppHealth
+EFC_10736_4126798990=1
+SHLVL=1
+PROCESSOR_ARCHITECTURE=AMD64
+TMPDIR=C:\Users\SHAMAM~1\AppData\Local\Temp
+HOME=C:\Users\shamama khan
+TERM_PROGRAM=mintty
+LC_CTYPE=en_US.UTF-8
+CLion=C:\Program Files\JetBrains\CLion 2025.2.1\bin
+------------
+Diagnostic: File system
+Outcome: Success
+Log:
+Temporary directory is 'C:\Users\shamama khan\AppData\Local\Temp\'
+Checking basic file I/O
+Writing to temporary file 'C:\Users\shamama khan\AppData\Local\Temp\86c04b6bb98d997ee1c8b013'
+Reading from temporary file 'C:\Users\shamama khan\AppData\Local\Temp\86c04b6bb98d997ee1c8b013'
+Deleting temporary file 'C:\Users\shamama khan\AppData\Local\Temp\86c04b6bb98d997ee1c8b013'
+Testing IFileSystem instance
+UserHomePath: C:\Users\shamama khan
+UserDataDirectoryPath: C:\Users\shamama khan\.gcm
+GetCurrentDirectory(): C:\xampp\htdocs\FaceRecognitionAttendance
+------------
+Diagnostic: Networking
+Outcome: Success
+Log:
+Checking networking and HTTP stack
+Creating HTTP client
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com
+Sending HEAD request to https://example.com
+Acquiring free TCP port
+Got port 62074
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:62074/
+Waiting for loopback connection
+Writing response
+Waiting for response data
+Loopback connection data OK
+------------
+Diagnostic: Git
+Outcome: Success
+Log:
+Getting Git version
+Git version is '2.56.1.windows.2'
+Locating current repository
+Git repository at 'C:/xampp/htdocs/FaceRecognitionAttendance/.git'
+Listing all Git configuration
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=openssl
+file:C:/Program Files/Git/etc/gitconfig	http.sslcainfo=C:/Program Files/Git/ucrt64/etc/ssl/certs/ca-bundle.crt
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=main
+file:C:/Users/shamama khan/.gitconfig	core.editor="C:\Users\shamama khan\AppData\Local\Programs\Microsoft VS Code\bin\code" --wait
+file:C:/Users/shamama khan/.gitconfig	user.name=Shamama Khan
+file:C:/Users/shamama khan/.gitconfig	user.email=somamakhan83@gmail.com
+file:C:/Users/shamama khan/.gitconfig	http.version=HTTP/1.1
+file:C:/Users/shamama khan/.gitconfig	credential.helper=manager
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/somamakhan83/FaceRecognitionAttendance.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+------------
+Diagnostic: Credential storage
+Outcome: Success
+Log:
+Credential store is: Windows Credential Manager
+Writing test credential...
+Reading test credential...
+Deleting test credential
+------------
+Diagnostic: Microsoft Entra authentication
+Outcome: Success
+Log:
+Checking Git Credential Manager MSAL token cache
+CacheDirectory: C:\Users\shamama khan\.gcm
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\shamama khan\.gcm\msal.cache
+Creating cache helper
+Verifying MSAL token cache persistence
+Checking shared Microsoft developer tool MSAL token cache
+CacheDirectory: C:\Users\shamama khan\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\shamama khan\AppData\Local\.IdentityService\msal.cache
+Creating cache helper
+Verifying MSAL token cache persistence
+------------
+Diagnostic: GitHub API
+Outcome: Success
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint
